@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data files
+Data/*.parquet
+Data/*.csv
+Data/*.xlsx
+
+# Model artifacts
+artifacts/model.pkl
+
+# Large outputs
+outputs/*.png
+outputs/*.csv
+outputs/*.json

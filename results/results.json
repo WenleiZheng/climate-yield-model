@@ -1,0 +1,164 @@
+{
+  "rows": 594,
+  "departments": 66,
+  "test_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "mean_yield_t_ha": 6.734281144781145,
+  "overall": {
+    "Last year": {
+      "mae": 0.9726329966329965,
+      "rmse": 1.2177702674324187
+    },
+    "Mean of last 5 years": {
+      "mae": 0.582260606060606,
+      "rmse": 0.7300575140850575
+    },
+    "Mean of all earlier years": {
+      "mae": 0.5346131038807806,
+      "rmse": 0.6753317593911724
+    },
+    "Department linear trend": {
+      "mae": 0.663125725770682,
+      "rmse": 0.812347795696356
+    },
+    "Ridge, history only": {
+      "mae": 0.7131945889992073,
+      "rmse": 0.971914056173878
+    },
+    "Ridge, history + weather": {
+      "mae": 0.6128011280221904,
+      "rmse": 0.7657012287123507
+    },
+    "Random forest, history + weather": {
+      "mae": 0.5284366072343688,
+      "rmse": 0.673669847718543
+    }
+  },
+  "best_baseline": "Mean of all earlier years",
+  "mae_by_year": {
+    "2017": {
+      "Last year": 1.7668333333333335,
+      "Mean of last 5 years": 0.4124848484848485,
+      "Mean of all earlier years": 0.40437662337662345,
+      "Department linear trend": 0.7590259740260972,
+      "Ridge, history only": 1.6879549990657816,
+      "Ridge, history + weather": 0.7018846703273871,
+      "Random forest, history + weather": 0.3340957476360601
+    },
+    "2018": {
+      "Last year": 0.5486212121212122,
+      "Mean of last 5 years": 0.33913333333333334,
+      "Mean of all earlier years": 0.3314469696969695,
+      "Department linear trend": 0.5322705627705463,
+      "Ridge, history only": 0.3838546747601094,
+      "Ridge, history + weather": 0.2945748397973225,
+      "Random forest, history + weather": 0.3173857978963757
+    },
+    "2019": {
+      "Last year": 0.9621212121212122,
+      "Mean of last 5 years": 0.8830999999999999,
+      "Mean of all earlier years": 0.8490269360269359,
+      "Department linear trend": 0.9976456228955989,
+      "Ridge, history only": 0.9689677075828335,
+      "Ridge, history + weather": 0.8187316711182777,
+      "Random forest, history + weather": 0.4977195356300371
+    },
+    "2020": {
+      "Last year": 1.1957727272727274,
+      "Mean of last 5 years": 0.7216090909090908,
+      "Mean of all earlier years": 0.6997484848484848,
+      "Department linear trend": 0.8098555555555395,
+      "Ridge, history only": 0.6627330147041016,
+      "Ridge, history + weather": 0.6950798922394293,
+      "Random forest, history + weather": 0.7939147136544237
+    },
+    "2021": {
+      "Last year": 0.7128181818181817,
+      "Mean of last 5 years": 0.4001606060606061,
+      "Mean of all earlier years": 0.2865922865013775,
+      "Department linear trend": 0.36862066115703984,
+      "Ridge, history only": 0.4049485257734935,
+      "Ridge, history + weather": 0.5208036825103063,
+      "Random forest, history + weather": 0.6179366850378802
+    },
+    "2022": {
+      "Last year": 0.5512727272727272,
+      "Mean of last 5 years": 0.5124606060606061,
+      "Mean of all earlier years": 0.5528737373737375,
+      "Department linear trend": 0.5347073002754831,
+      "Ridge, history only": 0.536057984352674,
+      "Ridge, history + weather": 0.8973137742587031,
+      "Random forest, history + weather": 0.5809588702831774
+    },
+    "2023": {
+      "Last year": 0.5530454545454547,
+      "Mean of last 5 years": 0.3353545454545456,
+      "Mean of all earlier years": 0.2990617715617716,
+      "Department linear trend": 0.38292482517481,
+      "Ridge, history only": 0.3162430726677616,
+      "Ridge, history + weather": 0.5953806813079279,
+      "Random forest, history + weather": 0.2990508579677106
+    },
+    "2024": {
+      "Last year": 1.207530303030303,
+      "Mean of last 5 years": 1.1068787878787878,
+      "Mean of all earlier years": 0.9981244588744589,
+      "Department linear trend": 1.044891275391266,
+      "Ridge, history only": 1.07106181131963,
+      "Ridge, history + weather": 0.6109437688173323,
+      "Random forest, history + weather": 0.7607105743294718
+    },
+    "2025": {
+      "Last year": 1.255681818181818,
+      "Mean of last 5 years": 0.5291636363636363,
+      "Mean of all earlier years": 0.3902666666666665,
+      "Department linear trend": 0.5381897546897565,
+      "Ridge, history only": 0.3869295107664815,
+      "Ridge, history + weather": 0.38049717182302817,
+      "Random forest, history + weather": 0.5541566826741828
+    }
+  },
+  "vs_best_baseline": {
+    "Ridge, history only": {
+      "mean": 0.17858148511842678,
+      "ci": [
+        0.012132230413424181,
+        0.4677093850588388
+      ],
+      "years_a_better": 3
+    },
+    "Ridge, history + weather": {
+      "mean": 0.07818802414140985,
+      "ci": [
+        -0.07383290217094272,
+        0.21597907475154665
+      ],
+      "years_a_better": 5
+    },
+    "Random forest, history + weather": {
+      "mean": -0.006176496646411807,
+      "ci": [
+        -0.1298016986259786,
+        0.11742114110297458
+      ],
+      "years_a_better": 5
+    }
+  },
+  "weather_vs_history_only": {
+    "mean": -0.1003934609770169,
+    "ci": [
+      -0.37289536667681605,
+      0.13145079339703208
+    ],
+    "years_a_better": 5
+  }
+}

@@ -4,6 +4,17 @@
 
 A walk-forward test of soft wheat yield models at French department level, on public data: each year is predicted by models fitted on earlier years only, and compared with baselines that need no model at all.
 
+![Bar chart of mean absolute error by method: the random forest with weather is only marginally ahead of the department mean of all earlier years](results/mae_by_method.png)
+
+## In 30 seconds
+
+| | |
+|---|---|
+| **Problem** | Do weather features predict French department wheat yields better than a naive baseline? |
+| **Approach** | Walk-forward test on public data, 2017 to 2025, with a bootstrap over years. |
+| **Finding** | The random forest beats the best baseline by 0.006 t/ha, which is no evidence of skill. |
+| **Limit** | Sixteen years of yields, and weather up to 31 July, so not a forecast. |
+
 ## Result: not convincingly
 
 Mean absolute error over 2017 to 2025 (594 department-years, 66 departments, mean yield 6.7 t/ha):

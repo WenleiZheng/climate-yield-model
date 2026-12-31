@@ -33,7 +33,7 @@ The random forest beats the best baseline by 0.006 t/ha, with a 95% interval of 
 
 ![Error by year](results/mae_by_year.png)
 
-Weather does help in some years. In 2024, the worst year for the best baseline (error 1.00 t/ha), ridge with weather features had 0.61. In 2022 and 2023 the same model was clearly worse. Adding weather to the ridge model lowers its average error by 0.10 t/ha, but the interval (-0.37 to +0.13) includes zero.
+Weather does help in some years. In 2024, the worst year for the best baseline (error 1.00 t/ha), ridge with weather features had 0.61. In 2022 and 2023 the same model was clearly worse. Adding weather to the ridge model lowers its average error by 0.10 t/ha, but the interval (-0.37 to +0.13) includes zero, and the whole average gain comes from 2017 alone (error 0.70 against 1.69): over 2018 to 2025 the model with weather is 0.01 t/ha worse on average.
 
 ## How it works
 
